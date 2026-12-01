@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PaymentCancel(){return <main className="auth-page"><section className="auth-card" style={{textAlign:"center"}}><div className="feature-icon" style={{margin:"0 auto",background:"#fff2e8",color:"#b97827"}}>!</div><h1>Payment not completed</h1><p>The checkout was cancelled or did not complete. You can return to your applications and retry payment when ready.</p><Link href="/citizen/applications" className="btn btn-primary" style={{marginTop:18}}>Back to applications</Link></section></main>}

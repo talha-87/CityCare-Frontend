@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function PaymentSuccess(){return <main className="auth-page"><section className="auth-card" style={{textAlign:"center"}}><div className="feature-icon" style={{margin:"0 auto",width:58,height:58}}>✓</div><h1>Payment return received</h1><p>SSLCommerz has returned you to CityCare. Check your payment history for the server-verified transaction status.</p><Link href="/citizen/payments" className="btn btn-primary" style={{marginTop:18}}>View payment history</Link></section></main>}
